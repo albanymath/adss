@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  
+  <title>Data Science and Analysis  Seminar</title>
+  <link rel="shortcut icon" href="UAfavicon.ico">
+  <link rel="stylesheet" href="seminar.css">
+  <meta name="author" content="Joshau Isralowitz">
+  <meta name="description" content="Analysis and Data Science Seminar, University at Albany, State University of New York.">
+  <meta name="keywords" content="analysis, machine learning, data science, operator theory, harmonic analysis">
+</head>
+
+
+
+
+
+
+<body>
+<div id="wrap">
+
+<div id="masthead">
+<p>
+  <a href="https://www.albany.edu/"><img alt="University at Albany, SUNY" src="UAlogo.png"></a>
+</p>
+<p>
+  <a href="https://www.albany.edu/cas/">College of Arts and&nbsp;Sciences</a><br>
+  <a href="https://www.albany.edu/math/">Department of Mathematics and&nbsp;Statistics</a>
+</p>
+</div>
+
+<h1>Data Science and Analysis  Seminar</h1>
+
+<div id="side">
+<h2>When and Where</h2>
+<p>Tuesdays 3-4PM, Massry B008 or   <abbr title="ZOOM"></abbr> ZOOM ID: 951 8640 0117  </p>
+<h2>Organizer</h2>
+<p>Joshua Isralowitz</p>
+
+<h2>Design</h2>
+<p><nobr>Template designed by Marco Varisco</nobr></p>
+
+<h2 class="noprint">Semesters</h2>
+<p class="noprint semesters">
+  <span class="thissemester">Fall 2026</span><br>
+ <a href="AnalysisSeminarSpring2026.html">Spring 2026</a><br>
+ <a href="AnalysisSeminarFall2025.html">Fall 2025</a><br>
+  <a href="AnalysisSeminarSpring2025.html">Spring 2025</a><br>
+  <a href="AnalysisSeminarFall2024.html">Fall 2024</a><br>
+  <a href="AnalysisSeminarSpring2024.html">Spring 2024</a><br>
+  <a href="AnalysisSeminarFall2023.html">Fall 2023</a><br>
+  <a href="AnalysisSeminarSpring2023.html">Spring 2023</a><br>
+  <a href="AnalysisSeminarFall2022.html">Fall 2022</a><br>
+  <a href="AnalysisSeminarSpring2022.html">Spring 2022</a><br>
+  <a href="AnalysisSeminarFall2021.html">Fall 2021</a><br>
+  <a href="AnalysisSeminarSpring2021.html">Spring 2021</a><br>
+  <a href="AnalysisSeminarFall2020.html">Fall 2020</a><br>
+  <a href="AnalysisSeminarSpring2020.html">Spring 2020</a><br>
+  <a href="AnalysisSeminarFall2019.html">Fall 2019</a><br>
+  <a href="AnalysisSeminarSpring2019.html">Spring 2019</a><br>
+  <a href="AnalysisSeminarFall2018.html">Fall 2018</a><br>
+  <a href="AnalysisSeminarSpring2018.html">Spring 2018</a><br>
+  <a href="AnalysisSeminarFall2017.html">Fall 2017</a><br>
+ 
+</p>
+
+
+<h2>Funding</h2>
+<p>Thanks to a <a href="https://www.simonsfoundation.org/">Simons Foundation</a> grant (#427196, Isralowitz)</p>
+</div>
+
+<div id="main">
+<h2>Fall Semester 2026</h2>
+<dl>
+
+
+
+<dt> September 1 </dt>
+<dd> <font color="#ffffff">  No Seminar, Spring Break </font>        </dd>
+<dd>&nbsp;</dd>
+
+
+
+<dt>September 8  </dt>
+<dd><a target="_blank" href="https://chong-l.github.io/"> Chong Liu (UAlbany) </a>   </dd>
+<dd>  Accelerated Bayesian Optimization for Drug Discovery  </dd>
+
+
+  
+<dt>September 15  </dt>
+<dd><a target="_blank" href="https://facultyweb.siena.edu/~jbannon/"> Jon Bannon </a>  (Siena University) </dd>
+<dd> <a  target="_blank" href="AnalysisSeminar2026September15.pdf"> From Checked Proofs to  
+  Reusable Mathematics: Lean, Mathlib, Autoformalization, and the  Future of Mathematics  </dd>
+
+
+<dt>September 22  </dt>
+<dd><a target="_blank" href="https://math.colgate.edu/~jchristensen/"> Jens Christensen </a>  (Colgate University) </dd>
+<dd> <a  target="_blank" href="AnalysisSeminar2026September22.pdf"> Snapshot Problems for the Euler-Poisson-Darboux Equation</dd>
+
+
+  
+<dt>September 29  </dt>
+<dd class="canceled"><a href="https://www.westpoint.edu/directory/mai-tran"> Mai Tran </a> (West Point Military Academy) </dd> 
+<dd class="canceled"> Title TBD </a> </dd>
+  
+
+
+
+<dt>October 6  </dt>
+<dd><a target="_blank" href = "https://scholar.google.com/citations?user=hJz_yVwAAAAJ&hl=en&inst=12410752515029022684"> Gang Zhou </a> (Binghamton University)</dd> 
+<dd><a  target="_blank" href="AnalysisSeminar2026October6.pdf">  The ETH Model of Quantum Measurement  </dd>
+
+<dt>October 20  </dt>
+<dd><a target="_blank" href="https://pxwu24.github.io/academic/"> Peixue Wu
+ </a> (Syracuse) </dd> 
+<dd> <a  target="_blank" href="AnalysisSeminar2026October20.pdf"> When Does Quantum Entanglement Help Send Classical Information Through Quantum Channels? </dd>
+
+<dt>October 27  </dt>
+<dd><a target="_blank" href = "https://yexf308.github.io/"> Felix Ye </a> (UAlbany)</dd> 
+<dd><a  target="_blank" href="AnalysisSeminar2026October27.pdf">  Beyond “ChatGPT, Please Prove  This 
+ Theorem”: Harnesses For  Mathematical Research  </dd>
+
+
+<dt> November 3 </dt>
+<dd> <font color="#ffffff">  No Seminar, Spring Break </font>        </dd>
+<dd>&nbsp;</dd>
+
+<dt>November 10  </dt>
+<dd class="canceled" ><a href="https://sites.google.com/view/s-looi/
+"> Sam Looi </a>  (CalTech) </dd>
+<dd class="canceled">   Title TBD  </dd>
+
+<dt> November 17 </dt>
+<dd> <font color="#ffffff">  No Seminar, Spring Break </font>        </dd>
+<dd>&nbsp;</dd>
+
+<dt> November 24 </dt>
+<dd> <font color="#ffffff">  No Seminar, Spring Break </font>        </dd>
+<dd>&nbsp;</dd>
+
+<dt> December 1 </dt>
+<dd> <font color="#ffffff">  No Seminar, Spring Break </font>        </dd>
+<dd>&nbsp;</dd>
+
+  
+<dt>December 8  </dt>
+<dd><a target="_blank" href="https://sites.google.com/site/chungnhanphu ">  Nh&acirc;n-Ph&uacute; Chung </a> (University of Economics, Ho Chi Minh city) </dd> 
+<dd><a  target="_blank" href="AnalysisSeminar2026December8.pdf"> Unbalanced Weak Optimal Transport </dd>
+
+
+
+</div>
+
+
+
+
+
+<div id="footer">
+<p><a class="printurl" href="https://www.albany.edu/cdn-cgi/l/email-protection#9bf1f2e8e9faf7f4ecf2efe1dbfaf7f9faf5e2b5feffee">Joshua Isralowitz, </a>  <time datetime="2017-09-14">August &nbsp;5, 2026</time></p>
+</div>
+
+</div>
+</body>
+</html>
